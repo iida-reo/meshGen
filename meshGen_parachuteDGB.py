@@ -65,6 +65,7 @@ class ParachuteClass:
     def main (self, outputDir, payloadName, meshEmbedded, inputEmbedded):
         """ Run through tasks to create parachute model/mesh
         """
+        # Recombination is only supported with transfinite meshing
         if flagRecombine and not flagTransfiniteMesh:
             raise ValueError("flagRecombine = True requires flagTransfiniteMesh = True.")
 
